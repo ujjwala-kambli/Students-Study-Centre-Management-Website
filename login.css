@@ -1,0 +1,100 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+/* BODY */
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(to right,#6a11cb,#2575fc);
+}
+
+/* CONTAINER */
+.login-container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+}
+
+/* LOGIN BOX */
+.login-box{
+    background:#fff;
+    padding:30px;
+    width:350px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+/* TITLE */
+.login-box h2{
+    margin-bottom:20px;
+    color:#2c3e50;
+}
+
+/* ROLE BUTTONS */
+.role-select{
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.role-btn{
+    flex:1;
+    padding:10px;
+    border:none;
+    background:#ddd;
+    cursor:pointer;
+    border-radius:6px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.role-btn.active{
+    background:#1abc9c;
+    color:white;
+}
+
+/* INPUTS */
+.login-box input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+/* BUTTON */
+.login-box button[type="submit"]{
+    width:100%;
+    padding:10px;
+    background:#1abc9c;
+    border:none;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+    margin-top:10px;
+    font-weight:bold;
+}
+
+.login-box button:hover{
+    background:#16a085;
+}
+
+/* ERROR */
+.error{
+    color:red;
+    margin-bottom:10px;
+}
+
+/* LINK */
+.link{
+    margin-top:15px;
+    font-size:14px;
+}

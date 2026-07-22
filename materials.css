@@ -1,0 +1,90 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+body{
+    font-family:'Segoe UI', sans-serif;
+}
+
+/* CONTAINER */
+.materials-container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    min-height:80vh;
+    text-align:center;
+}
+
+/* TITLE */
+.materials-container h1{
+    font-size:34px;
+    color:#fff;
+    margin-bottom:30px;
+}
+
+/* GRID */
+.materials-grid{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:25px;
+}
+
+/* CARD */
+.card{
+    background:#fff;
+    padding:25px;
+    border-radius:15px;
+    width:320px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+/* TEXT */
+.card h3{
+    color:#2c3e50;
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#666;
+    font-size:14px;
+}
+
+/* ✅ MAIN FIX (SIDE BY SIDE BUTTONS) */
+.btn-row{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-top:10px;
+}
+
+/* BUTTON */
+.btn{
+    padding:8px 15px;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+}
+
+/* VIEW */
+.view{
+    background:#3498db;
+}
+
+/* DOWNLOAD */
+.download{
+    background:#2ecc71;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    .card{
+        width:90%;
+    }
+}

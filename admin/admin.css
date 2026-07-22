@@ -1,0 +1,142 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+/* BODY */
+body{
+    background:#f4f6f9;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:220px;
+    height:100vh;
+    background:#2c3e50;
+    color:white;
+    position:fixed;
+    top:0;
+    left:0;
+}
+
+.sidebar h2{
+    text-align:center;
+    padding:20px;
+    border-bottom:1px solid #444;
+}
+
+.sidebar a{
+    display:block;
+    padding:12px 20px;
+    color:white !important;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.sidebar a:hover{
+    background:#34495e;
+}
+
+/* HEADER */
+.header{
+    position:fixed;
+    top:0;
+    left:220px;
+    width:calc(100% - 220px);
+    height:60px;
+    background:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 20px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* MAIN CONTENT */
+.main{
+    margin-left:220px;
+    margin-top:60px;
+    padding:20px;
+}
+
+/* CARD */
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    /* max-width:500px;
+    margin:30px auto; */
+}
+
+/* FORM */
+input, textarea{
+    width:70%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background:#3498db;
+    color:white;
+    padding:10px;
+    border:none;
+    width:70%;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#2980b9;
+}
+
+/* TABLE */
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+th, td{
+    padding:10px;
+    border-bottom:1px solid #ddd;
+    text-align:left;
+}
+
+th{
+    background:#3498db;
+    color:white;
+}
+
+/* MESSAGE */
+.success{
+    color:green;
+}
+
+.error{
+    color:red;
+}
+
+/* BUTTON LINKS */
+.main a{
+    display:inline-block;
+    padding:10px 15px;
+    background:#3498db;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    margin:5px;
+}
+
+.main a:hover{
+    background:#2980b9;
+}
+.form-card{
+    max-width:500px;
+    margin:30px auto;
+}

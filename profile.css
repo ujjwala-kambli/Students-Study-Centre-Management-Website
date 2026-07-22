@@ -1,0 +1,114 @@
+/* BODY BACKGROUND (same as index gradient) */
+body{
+    margin: 0;
+    padding-top: 70px; /* 🔥 navbar साठी space */
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, purple, blue);
+}
+
+/* 🔥 STICKY NAVBAR */
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* NAVBAR DESIGN */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 20px;
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+}
+
+/* LOGO */
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    height:40px;
+}
+
+/* MENU */
+nav ul{
+    display:flex;
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+nav ul li{
+    margin:0 10px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+}
+
+/* HOVER */
+nav ul li a:hover{
+    color:#20c997;
+}
+
+/* PROFILE SECTION */
+.profile-section{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* PROFILE CARD */
+.profile-card{
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transition: 0.3s ease;
+}
+
+.profile-card:hover{
+    transform: translateY(-5px);
+}
+
+/* NAME */
+.profile-card h2{
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* INFO */
+.profile-info p{
+    margin: 10px 0;
+    font-size: 16px;
+    color: #555;
+}
+
+.profile-info span{
+    font-weight: bold;
+    color: #000;
+}
+
+/* BUTTON */
+.profile-btn{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #20c997;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.profile-btn:hover{
+    background: #17a589;
+}

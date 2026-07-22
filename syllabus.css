@@ -1,0 +1,45 @@
+/* TITLE */
+.title{
+    text-align:center;
+    margin-top:30px;
+    color:#fff;
+}
+
+/* CONTAINER */
+.container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:40px;
+}
+
+/* CARD */
+.card{
+    background:#fff;
+    padding:20px;
+    width:250px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    padding:10px 15px;
+    background:#3498db;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    margin-top:10px;
+}
+
+/* VIEW */
+.view{
+    background:#3498db;
+}
+
+/* DOWNLOAD */
+.download{
+    background:#2ecc71;
+}
